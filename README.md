@@ -1,1 +1,3 @@
-# Theory_of_finite-time_pulse_of_ETPA
+# Theory of finite-time pulse of ETPA
+
+Code to compute CTPA and ETPA cross sections from the perturbation theory at finite time
